@@ -13,7 +13,7 @@ EAGLE is a NAS implementation that finds Neural Network architectures from scrac
 
 ## Local Reinforcement Learning
 
-![Local Reinforcement Learning](images/local-rl.png)
+![Local Reinforcement Learning](https://github.com/Seegnify/EAGLE/images/local-rl.png)
 
 Reinforcement learning is a type of machine learning where an agent such as neural network learns by interacting with an environment. The agent sends actions to the environment and the environment provides input and feedback to the agent. The correct agent actions are rewarded by the environment higher, and the incorrect actions are rewarded less. The agent learns to act correctly by correlating input, actions and rewards.
 
